@@ -30,7 +30,7 @@
                     <p class="text-xs text-slate-500 flex items-center justify-center md:justify-start">
                         <svg class="w-4 h-4 text-emerald-600 mr-1.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25s-7.5-4.108-7.5-11.25g"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25s-7.5-4.108-7.5-11.25"></path>
                         </svg>
                         {{ $restaurant->address }}
                     </p>
@@ -55,7 +55,7 @@
                                         @if($menu->image)
                                             <img src="{{ asset('storage/' . $menu->image) }}" alt="{{ $menu->name }}" class="w-full h-full object-cover">
                                         @else
-                                            <div class="w-full h-full bg-emerald-55 flex items-center justify-center text-emerald-700 font-bold">
+                                            <div class="w-full h-full bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold">
                                                 Food
                                             </div>
                                         @endif
